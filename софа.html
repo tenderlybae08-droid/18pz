@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>онлайн-кафе</title>
+<style>
+ 
+
+header {
+    background: #d2691e;
+    background-color: #ffe5e5; 
+    padding: 20px 40px;
+    text-align: center; 
+}
+
+
+  header h1 {
+    font-size: 3em;
+    margin: 0 0 10px 0;
+  }
+
+  nav {
+    display: flex; 
+    gap: 20px;
+    justify-content: center;
+    background-color: #e5f7ff; 
+    padding: 10px;
+    margin: 5px 0;
+  }
+
+ main {
+    padding: 40px;
+  }
+
+  main h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+  }
+
+  .dishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+  }
+
+  .dish {
+    background: white;
+    padding: 15px; Ы
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .dish img {
+    width: 200px; 
+    border: 2px solid  #003153;
+    border-radius: 5px;
+  }
+
+  .dish h3 {
+    color: #003153; 
+    margin: 15px 0 8px 0;
+  }
+
+  .dish p {
+    font-size: 1em; 
+    line-height: 1.4;
+    color: #555;
+    margin: 0;
+  }
+
+@media (max-width: 1024px) {
+    header h1 {
+      font-size: 2em; 
+    }
+    nav {
+      flex-direction: column; 
+    }
+    main {
+      padding: 20px; 
+    }
+    .dishes {
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 15px;
+    }
+    .dish img {
+      width: 150px; 
+    }
+  }
+
+  
+
+ @media (max-width: 480px) {
+  footer p:not(.adress) {
+    display: none;
+  }
+  footer p.adress {
+    display: block;
+  }
+  footer {
+    text-align: center;
+  }
+}
+ 
+
+footer {
+    background-color: #ffe5e5;             
+    text-align: center;        
+    padding: 15px 0;          
+}
+
+</style>
+</head>
+<body>
+    <header>
+        <h1>Кафе "Акуна Матата"</h1>
+        <nav>
+            <a href="#history">главная</a> 
+            <a href="#gallery">меню</a> 
+            <a href="#contact">контакты</a>
+        </nav>
+    </header>
+
+<main>
+<section id="gallery">
+<h2>Наши блюда</h2>
+<div class="dishes"> 
+<div class="dish"> 
+<img src="salat.jfif" alt="Салат цезарь" />
+<h3>Салат цезарь</h3>
+<p>Классический салат с курицей и вкусным соусом</p>
+</div>
+
+ <div class="dish">
+<img src="pizza.webp" alt="Пицца Пепперони" />
+<h3>Пицца Пеперони</h3>
+<p>Тонкое тесто,колбаска и сочные томаты.</p>
+</div>
+
+<div class="dish">
+<img src="chiz.jfif" alt="Чизкейк" />
+<h3>Чизкейк</h3>
+<p>Нежный десерт с джемом.</p>
+</div>
+</div>
+</main>
+  
+
+    
+<section id="contact">
+    <footer>
+        <p class="adress">Адрес: ул. Виноградная 1, п. Сукко</p>
+        <p>Время работы: с 10:00 до 22:00</p>
+        <p>88005535555</p>
+    </footer>
+</section>
+
+</body>
+</html>
